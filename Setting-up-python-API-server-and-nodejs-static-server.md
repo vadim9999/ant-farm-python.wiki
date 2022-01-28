@@ -28,6 +28,11 @@ sudo systemctl status ant-farm-python-server.service
 ```
 sudo systemctl daemon-reload
 ```
+Enable service
+```
+sudo systemctl enable test.service
+```
+Setting up for writing logs
 
 ```
 sudo nano /etc/rsyslog.d/ant-farm-python-server.conf
@@ -43,11 +48,7 @@ if $programname == 'ant-farm-python-server' then /var/log/ant-farm-python-server
 `sudo chown root:adm /var/log/ant-farm-python-server.log`
 
 ```
-Just use the journalctl command, as in:
-
 journalctl -u service-name.service
-
-Or, to see only log messages for the current boot:
-
+log messages for the current boot:
 journalctl -u service-name.service -b
 ```
