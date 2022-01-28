@@ -10,6 +10,7 @@ Raspbian OS info:
 For Raspberry Pi Zero Wireless with Raspbian stretch, installation was successful on this commit - https://github.com/richardghirst/PiBits/tree/4309bab2cae48600e755452a15c89a7ab3f03dfb
 ```
 git clone https://github.com/richardghirst/PiBits.git
+git checkout 4309bab2cae48600e755452a15c89a7ab3f03dfb
 cd PiBits/ServoBlaster/user
 make
 sudo make install
