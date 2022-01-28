@@ -22,16 +22,18 @@ WantedBy=multi-user.target
 ```
 
 ```
-sudo systemctl status ant-farm-python-server.service
-```
-
-```
 sudo systemctl daemon-reload
 ```
 Enable service
 ```
-sudo systemctl enable test.service
+sudo systemctl enable ant-farm-python-server.service
 ```
+Checking status and start
+```
+sudo systemctl status ant-farm-python-server.service
+sudo systemctl start ant-farm-python-server.service
+```
+
 Setting up for writing logs
 
 ```
@@ -52,3 +54,41 @@ journalctl -u service-name.service
 log messages for the current boot:
 journalctl -u service-name.service -b
 ```
+
+
+***
+
+
+### Setting up nodejs server
+
+```
+ sudo nano /etc/systemd/system/ant-farm-nodejs-server.service
+```
+
+```
+[Unit]
+Description=My test service
+After=multi-user.target
+
+[Service]
+Type=simple
+Restart=no
+ExecStart=/usr/local/bin/node /home/pi/ant-farm-nodejs/server.js
+
+[Install]
+WantedBy=multi-user.target
+```
+
+```
+sudo systemctl daemon-reload
+```
+Enable service
+```
+sudo systemctl enable ant-farm-nodejs-server.service
+```
+Checking status and start
+```
+sudo systemctl status ant-farm-nodejs-server.service
+sudo systemctl start ant-farm-nodejs-server.service
+```
+
