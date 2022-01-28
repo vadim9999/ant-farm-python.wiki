@@ -7,8 +7,7 @@ Raspbian OS info:
 * Linux raspberrypi 4.14.79+ #1159 Sun Nov 4 17:28:08 GMT 2018 armv6l GNU/Linux
 * gcc version 4.9.3
 
-For Raspberry Pi Zero Wireless with Raspbian stretch, installation was successful on this commit - https://github.com/richardghirst/PiBits
-/tree/4309bab2cae48600e755452a15c89a7ab3f03dfb
+For Raspberry Pi Zero Wireless with Raspbian stretch, installation was successful on this commit - https://github.com/richardghirst/PiBits/tree/4309bab2cae48600e755452a15c89a7ab3f03dfb
 ```
 git clone https://github.com/richardghirst/PiBits.git
 cd PiBits/ServoBlaster/user
