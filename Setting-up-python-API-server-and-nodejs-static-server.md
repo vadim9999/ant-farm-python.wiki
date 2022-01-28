@@ -67,7 +67,7 @@ journalctl -u service-name.service -b
 
 ```
 [Unit]
-Description=My test service
+Description=Ant Farm nodejs server
 After=multi-user.target
 
 [Service]
