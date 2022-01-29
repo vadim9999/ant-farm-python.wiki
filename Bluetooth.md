@@ -1,8 +1,8 @@
+this command start device discoverable
 ```
 subprocess.call(['sudo', 'hciconfig', 'hci0', 'piscan'])
 ```
 
-this command start device discoverable
 changing raspberry name use this
 
 ```
